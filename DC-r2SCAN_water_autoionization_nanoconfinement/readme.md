@@ -1,7 +1,7 @@
-# Sub-Nanometer Confinement Suppresses Autoionization of Water
-## Saswata Dasgupta, Suman Saha and Francesco Paesani
+# Sub-nanometer Confinement Suppresses Autoionization of Water
 
-**Paper (preprint)**: [https://doi.org/10.26434/chemrxiv-2025-vtwpr](https://doi.org/10.26434/chemrxiv-2025-vtwpr)
+S. Dasgupta, S. Saha, and F. Paesani.
+[*J. Am. Chem. Soc.* **147**, 25167–25173 (2025)](https://doi.org/10.1021/jacs.5c08273).
 
 This repository contains the raw data of the paper mentioned above.
 

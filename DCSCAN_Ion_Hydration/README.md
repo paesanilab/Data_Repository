@@ -1,10 +1,7 @@
-#  Consistent density functional theory-based description of ion hydration through density-corrected many-body representations
-## Etienne Palos, Alessandro Caruso and Francesco Paesani
-### JCP (2023)
-[![J. Chem. Phys](https://doi.org/10.1063/5.0174577)
+# Consistent density functional theory-based description of ion hydration through density-corrected many-body representations
 
-This repository contains the raw data of the paper mentioned above.
+E. Palos, A. Caruso, and F. Paesani.
+[*J. Chem. Phys.* **159**, 181101 (2023)](https://doi.org/10.1063/5.0174577).
 
- * ```training_sets``` : 2-body and 3-body training sets for MB-SCAN and MB-SCAN(DC).
- * ```rdf_data``` : rdf data files for MB-SCAN and MB-SCAN(DC) simulations used in paper.
+The `rdf_data/` directory contains a blank placeholder, [`na`](rdf_data/na). The authors state that the data supporting the study are available from the corresponding author upon request. [Data availability statement](https://pubs.aip.org/aip/jcp/article-pdf/doi/10.1063/5.0174577/18205349/181101_1_5.0174577.pdf#page=7)
 

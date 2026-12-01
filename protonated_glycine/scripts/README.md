@@ -1,6 +1,6 @@
-# Scripts and Figures for Microsolvation of Protonated Glycine: Infrared Spectra from Data-Driven Quantum Many-Body Simulations
+# Scripts and figures for microsolvation of protonated glycine
 
-
+See the [project README](../README.md) for the publication citation.
 
 1. ```deepmd-qc-training```: contains json file of the parameters used in the qc@mb-nrg training
 2. ```figures```: contains all scripts and data files used to make main text and SI figures from the paper

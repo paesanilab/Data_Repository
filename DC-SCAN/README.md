@@ -1,7 +1,7 @@
-# How Good is the Density-Corrected SCAN Functional for Neutral and Ionic Aqueous Systems, and What is so Right about the Hartree-Fock Density?
-## Saswata Dasgupta, Chandra Shahi, Pradeep Bhetwal, John P Perdew and Francesco Paesani
-### ChemRxiv (2021)
-[![ChemRxiv](https://img.shields.io/badge/ChemRxiv-10.33774-red)](https://chemrxiv.org/engage/chemrxiv/article-details/62468f9358f7af2f0eae6081)
+# How Good Is the Density-Corrected SCAN Functional for Neutral and Ionic Aqueous Systems, and What Is So Right about the Hartree–Fock Density?
+
+S. Dasgupta, C. Shahi, P. Bhetwal, J. P. Perdew, and F. Paesani.
+[*J. Chem. Theory Comput.* **18**, 4745–4761 (2022)](https://doi.org/10.1021/acs.jctc.2c00313).
 
 This repository contains the raw data of the paper mentioned above.
 

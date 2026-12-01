@@ -1,8 +1,8 @@
 # SU-102 Li+/PC Simulations
 
-This folder contains the data for the paper *Molecular Origins of Lithium-Ion Transport in the Anionic Metal–Organic Framework SU-102*.
-
-Paper link: [Will be updated later](#)
+S. Saha, Y. Lu, Z. Yang, J. J. Oppenheim, V. V. Singh, M. Dincă, and F. Paesani.
+“Molecular Origins of Lithium-Ion Transport in the Anionic Metal–Organic Framework SU-102.”
+[*J. Am. Chem. Soc.* (2026), published online November 19, 2026](https://doi.org/10.1021/jacs.6c17976).
 
 LAMMPS inputs and equilibrated structures for two Li+/propylene carbonate (PC) workflows in SU-102:
 

@@ -1,6 +1,8 @@
-# Source data for figure plots
+# Single-Ion Hydration Through the Lens of Data-Driven Many-Body Potentials
 
-This flat folder contains 12 numerical TSV tables. These tables contain the data necessary to plot the curves used in the manuscript figures. This repo also contains python scripts to regenerate the figure panels as PNG files.
+F. Paesani, S. Saha, R. Rashmi, H. Agnew, X. Zhu, and O. Zhou. [*J. Phys. Chem. Lett.* **17**, 13098–13112 (2026)](https://doi.org/10.1021/acs.jpclett.6c02987).
+
+This folder contains 12 numerical TSV tables and Python scripts to regenerate the numerical panels from the Perspective as PNG files.
 
 ## Reproduce the numerical panels using only this folder
 
@@ -13,11 +15,11 @@ python3 reproduce_all.py
 
 Alternatively run `python3 reproduce_figure_1.py`, `python3 reproduce_figure_2.py`, `python3 reproduce_figure_3.py`, or `python3 reproduce_figure_4.py` individually. `plot_common.py` supplies the local TSV reader and shared display settings.
 
-The scripts produce 19 separate PNGs in `panels/`: six for Figure 1, three for Figure 2, six for Figure 3, and four for Figure 4. They recreate the numerical curves, bars, and uncertainty bounds with similar styling and panel arrangement, but it does not automatically assemble the panels into a combined figure. The image-only Figure 2(c) and Figure 4(a) remain excluded.
+The scripts produce 19 separate PNGs in `panels/` covering six panels for Figure 1, three for Figure 2, six for Figure 3, and four for Figure 4. The files recreate the numerical curves, bars, and uncertainty bounds. Figure 2(c) and Figure 4(a) are image-only panels outside the scope of these scripts.
 
 ## Tables and panel mapping
 
-| Table | Current manuscript panel | Rows | Columns |
+| Table | Figure panel | Rows | Columns |
 |---|---|---:|---|
 | `figure_1_almo_eda.tsv` | 1(c): F⁻, I⁻, Li⁺, Cs⁺ | 160 | `ion`, `method`, `component`, `energy_kcal_mol` |
 | `figure_1_energy_rmse.tsv` | 1(a): halides; 1(b): alkali metals | 45 | `ion`, `method`, `rmse_kcal_mol` |

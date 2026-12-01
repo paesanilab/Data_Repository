@@ -61,9 +61,9 @@ def save(fig, name):
     directory = ROOT / 'panels'
     directory.mkdir(exist_ok=True)
     (directory / 'README.md').write_text(
-        '# Numerical reproducer panels\n\nThese 19 separate PNGs are generated solely from the parent TSV files. '
-        'Run `python3 reproduce_all.py` from output_data to regenerate them. '
-        'Figure 2(c) and Figure 4(a) have no numerical sources here and are omitted.\n')
+        '# Numerical reproducer panels\n\n'
+        'Run `python3 reproduce_all.py` from the [project directory](../README.md) to regenerate these 19 PNGs '
+        'from the TSV files. Figure 2(c) and Figure 4(a) are image-only panels outside the scope of the scripts.\n')
     path = directory / (name + '.png')
     fig.savefig(path, dpi=300, facecolor='white')
     plt.close(fig)

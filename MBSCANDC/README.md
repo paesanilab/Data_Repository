@@ -1,7 +1,7 @@
 # Elevating density functional theory to chemical accuracy for water simulations through a density-corrected many-body formalism
-## Saswata Dasgupta, Eleftherios Lambros, John Perdew and Francesco Paesani
-### ChemRxiv (2021)
-[![ChemRxiv](https://img.shields.io/badge/ChemRxiv-10.33774-red)](https://chemrxiv.org/engage/chemrxiv/article-details/615b42f90ad1ff19078a2c65)
+
+S. Dasgupta, E. Lambros, J. P. Perdew, and F. Paesani.
+[*Nat. Commun.* **12**, 6359 (2021)](https://doi.org/10.1038/s41467-021-26618-9).
 
 This repository contains the raw data of the paper mentioned above.
 

@@ -1,3 +1,6 @@
-Scripts used in the air/ice interface SFG paper:
+Dissecting the Molecular Structure of the Air/Ice Interface from Quantum Simulations of the Sum-Frequency Generation Spectrum
 
-1. graph_qc-compress_mbpol23_type1.pb: QC@MB-pol(2023) graph file
+R. Rashmi and F. Paesani. J. Am. Chem. Soc. 147, 1903–1910 (2025).
+https://doi.org/10.1021/jacs.4c14610
+
+graph_qc-compress_mbpol23_type1.pb is the QC@MB-pol(2023) model used in the air/ice study.

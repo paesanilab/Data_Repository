@@ -1,1 +1,10 @@
+Constraints on the location of the liquid–liquid critical point in water
 
+F. Sciortino, Y. Zhai, S. L. Bore, and F. Paesani. Nat. Phys. 21, 480–485 (2025).
+https://doi.org/10.1038/s41567-024-02761-0
+
+The three ZIP archives contain source data for Figures 1–3.
+
+- data_figure1.zip contains density and energy data across temperatures and pressures.
+- data_figure2.zip contains free-energy profiles and density and energy data.
+- data_figure3.zip contains phase boundaries, thermodynamic loci, and critical-point coordinates.
