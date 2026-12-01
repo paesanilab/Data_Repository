@@ -1,10 +1,16 @@
-The molecular models of NU-1500-Cr in the format of MBX interface with LAMMPS.
+# Water adsorption in NU-1500-Cr
+
+C.-H. Ho, M. L. Valentine, Z. Chen, H. Xie, O. K. Farha, W. Xiong, and F. Paesani.
+“Structure and thermodynamics of water adsorption in NU-1500-Cr.”
+[*Commun. Chem.* **6**, 70 (2023)](https://doi.org/10.1038/s42004-023-00870-0).
+
+This folder contains NU-1500-Cr models for LAMMPS with MBX.
 
 Files description:
 
 unsaturated_framework: NU-1500-Cr framework with unsaturated Cr sites. Only partial Cr sites are saturated by chlorides.
 
-saturated_framework: NU-1500-Cr framework with all Cr sites saturated with water molecules or chlorides. This configuration is considered as the "empty" framework in this study. See J. Am. Chem. Soc. 2019, 141, 2900−2905 and the crystallography data in its Supporting Information.
+saturated_framework: NU-1500-Cr framework with all Cr sites saturated with water molecules or chlorides. This configuration is considered as the "empty" framework in this study. The Supporting Information of the original framework paper contains the crystallographic data. [Chen et al., *J. Am. Chem. Soc.* **141**, 2900–2905 (2019)](https://doi.org/10.1021/jacs.8b13710)
 
 saturated_framework_+512w: NU-1500-Cr framework with all Cr sites saturated with water molecules or chlorides, with additional 512 water molecules loaded via Packmol (i.e. in total 16 + 512 = 528 water molecules).
 

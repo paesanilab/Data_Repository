@@ -5,7 +5,7 @@ This folder contains sample input files for molecular simulations of MOF-808 usi
 ## File description
 
 ```text
-updated/
+updated_parameters_2025/
 ├── README.md
 ├── force_field/
 │   ├── README.md
@@ -37,13 +37,15 @@ updated/
 
 `force_field/PAIR_COEFFICIENTS`: nonbonded LJ coefficients for the MOF-808 framework and the hydrated system's H2O–MOF mixed terms. The `lj/cut` sub-style is written explicitly because the MB-pol sample uses the `hybrid/overlay` pair style. H2O–MOF terms use Lorentz–Berthelot mixing with O-O `(sigma, epsilon) = (3.26393 A, 0.26948 kcal/mol)` and H-H `(2.68354 A, 3.7e-10 kcal/mol)` site parameters.
 
-`force_field/PAIR_COEFFICIENTS_EMPTY_MOF`: MOF-only nonbonded LJ coefficients for the empty framework. It contains only atom types 1–11 and no H2O–MOF terms. Both input files include the basename `PAIR_COEFFICIENTS`; stage this empty-MOF file under that basename for `in.empty_mof`, and stage the hydrated file under that basename for `in.mof_water`.
+`force_field/PAIR_COEFFICIENTS_EMPTY_MOF` contains MOF-only nonbonded LJ coefficients for atom types 1–11. Copy it into the empty-framework run directory as `PAIR_COEFFICIENTS_EMPTY_MOF`, the filename included by `in.empty_mof`. For `in.mof_water`, copy the hydrated coefficient file into the run directory as `PAIR_COEFFICIENTS`.
 
 ## Parameters
 
 The MOF-808 force-field parameters and atomic charges used in these sample files are reported in:
 
-Y. Pan, S. Saha, M. Burigana, V. Singh, O. M. Yaghi, and F. Paesani, **“Thermodynamics of alkali metal ion uptake from aqueous solution in MOF-808,”** *Chemical Science* **16**, 12129–12138 (2025). https://doi.org/10.1039/D5SC01596K
+Y. Pan, S. Saha, M. Burigana, V. Singh, O. M. Yaghi, and F. Paesani.
+“Thermodynamics of alkali metal ion uptake from aqueous solution in MOF-808.”
+[*Chem. Sci.* **16**, 12129–12138 (2025)](https://doi.org/10.1039/D5SC01596K).
 
 The files in `force_field/` collect the corresponding bonded and nonbonded parameters in the format required by LAMMPS.
 

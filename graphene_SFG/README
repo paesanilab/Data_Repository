@@ -1,3 +1,6 @@
-Scripts used in the graphene/water interface SFG paper:
+Revealing the Water Structure at Neutral and Charged Graphene/Water Interfaces through Quantum Simulations of Sum Frequency Generation Spectra
 
-1. graph_qc_mbpol-compress.pb: QC@MB-pol graph file
+R. Rashmi, T. O. Balogun, G. Azom, H. Agnew, R. Kumar, and F. Paesani. ACS Nano 19, 4876–4886 (2025).
+https://doi.org/10.1021/acsnano.4c16486
+
+graph_qc_mbpol-compress.pb is the QC@MB-pol model used in the graphene/water study.

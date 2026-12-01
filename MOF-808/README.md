@@ -1,4 +1,10 @@
-This folder contains input files for the molecular model of MOF-808 in the format of MBX interfaced with [LAMMPS](https://github.com/lammps/lammps)
+# Water adsorption in MOF-808
+
+H. O. Frank and F. Paesani. “Molecular driving forces for water adsorption in MOF-808: A comparative analysis with UiO-66.”
+[*J. Chem. Phys.* **160**, 094703 (2024)](https://doi.org/10.1063/5.0189569).
+
+This folder contains the original water-adsorption inputs for the molecular model of MOF-808 using [LAMMPS](https://github.com/lammps/lammps) with MBX. The [2025 examples](updated_parameters_2025/README.md) document the updated framework parameters and their citation.
+
 File description:
 
 empty_mof.system: the 1x1x1 MOF-808 framework.

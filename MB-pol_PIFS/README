@@ -1,3 +1,8 @@
+Permutationally Invariant Fourier Series for Accurate and Robust Data-Driven Many-Body Potentials
+
+X. Zhu and F. Paesani. J. Chem. Theory Comput. 21, 6950–6963 (2025).
+https://doi.org/10.1021/acs.jctc.5c00407
+
 ---
 MBX_PIFS_CMAKE.tar.gz contains MBX for MB-pol(PIFS).
 To use MB-pol(PIFS), use water monomer name as "h2o_mb" (in LAMMPS fix)

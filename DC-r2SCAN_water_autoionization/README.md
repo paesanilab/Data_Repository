@@ -1,6 +1,7 @@
 # Nuclear Quantum Effects and the Grotthuss Mechanism Dictate the pH of Liquid Water
-## Saswata Dasgupta, Giuseppe Cassone and Francesco Paesani
 
+S. Dasgupta, G. Cassone, and F. Paesani.
+[*J. Phys. Chem. Lett.* **16**, 2996–3003 (2025)](https://doi.org/10.1021/acs.jpclett.5c00168).
 
 This repository contains the raw data of the paper mentioned above.
 
