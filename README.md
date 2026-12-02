@@ -8,6 +8,7 @@ The project READMEs describe the datasets, model files, and simulation inputs an
 | --- | --- |
 | [Alkali-Metal](Alkali-Metal/README.md) | [Alkali–water dimers, J. Chem. Phys. 147, 161715 (2017)](https://doi.org/10.1063/1.4993213), [Cs⁺ trimer spectroscopy, J. Chem. Phys. 153, 044306 (2020)](https://doi.org/10.1063/5.0013101), [Na⁺ and K⁺ hydration, J. Phys. Chem. B 126, 9349–9360 (2022)](https://doi.org/10.1021/acs.jpcb.2c05674) |
 | [CALF-20-competitive](CALF-20-competitive/README.md) | [Competitive adsorption in CALF-20, ACS Appl. Mater. Interfaces 15, 48287–48295 (2023)](https://doi.org/10.1021/acsami.3c11092) |
+| [Co2-h2o](Co2-h2o/README.md) | [Many-body models for CO₂/H₂O mixtures, J. Chem. Theory Comput. 16, 2246–2257 (2020)](https://doi.org/10.1021/acs.jctc.9b01175) |
 | [DC-SCAN](DC-SCAN/README.md) | [DC-SCAN for neutral and ionic aqueous systems, J. Chem. Theory Comput. 18, 4745–4761 (2022)](https://doi.org/10.1021/acs.jctc.2c00313) |
 | [DC-r2SCAN_water_autoionization](DC-r2SCAN_water_autoionization/README.md) | [Liquid-water autoionization, J. Phys. Chem. Lett. 16, 2996–3003 (2025)](https://doi.org/10.1021/acs.jpclett.5c00168) |
 | [DC-r2SCAN_water_autoionization_nanoconfinement](DC-r2SCAN_water_autoionization_nanoconfinement/readme.md) | [Autoionization under sub-nanometer confinement, J. Am. Chem. Soc. 147, 25167–25173 (2025)](https://doi.org/10.1021/jacs.5c08273) |
