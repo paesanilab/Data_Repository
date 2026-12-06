@@ -1,0 +1,82 @@
+memory,1024,M
+
+gthresh,zero=1.0e-16,twoint=3.0e-15,energy=1.0e-12,gradient=1.0e-8,optstep=1.0e-6,optgrad=1.0e-6
+
+! Extrapolation from peterson's paper
+! J. Chem. Phys. 131, 194105 (2009); http://dx.doi.org/10.1063/1.3265857
+PROC EXTRAP
+  A=EXP(-ALPHA*(X_LOW-X_HIGH))
+  E_HF_CBS=(HF_LOW - A*HF_HIGH)/(1-A)
+  B=(X_LOW/X_HIGH)^(-BETA)
+  E_CCSD_CBS=(CCSD_LOW - B*CCSD_HIGH)/(1-B)
+  C=(X_LOW/X_HIGH)^(-GAMMA)
+  E_T_CBS=(T_LOW - C*T_HIGH)/(1-C)
+ENDPROC
+
+geomtyp=xyz
+symmetry,nosym
+geometry={
+ C         -0.0414221542       -0.0864311511       -0.0068663069
+ O         -0.6155619984        0.7398319360       -0.6038964669
+ O          0.5584330195       -0.8896057562        0.5963511764
+ O         -2.0724611482       -1.9094617821       -0.4957344625
+ H         -2.8848199441       -1.7657771982       -0.9897861906
+ H         -2.1218595596       -2.8260724180       -0.2093029456
+}
+
+basis={
+default=avtz
+set,df
+default=avtz/mp2fit
+set,jk
+default=avtz/jkfit
+set,ri
+default=avtz/optri
+}
+
+dummy,C1,O1,H1
+CHARGE=0,SPIN=0
+{hf;start,atdens;shift,-1.0,-0.5}
+HF_LOW=ENERGY
+{mp2}
+{ccsd(t)-f12b,df_basis=df,df_basis_exch=jk,ri_basis=ri,THRDEN=1.0e-9,THRVAR=1.0e-11}
+CCSD_LOW=ENERGC-ENERGR
+T_LOW=ENERGY-ENERGC
+
+e_AB_AB_t=energy
+
+SYMMETRY,NOSYM
+basis={
+default=avqz
+set,df
+default=avqz/mp2fit
+set,jk
+default=avqz/jkfit
+set,ri
+default=avqz/optri
+}
+
+CHARGE=0,SPIN=0
+{hf;start,atdens;shift,-1.0,-0.5}
+HF_HIGH=ENERGY
+{mp2}
+{ccsd(t)-f12b,df_basis=df,df_basis_exch=jk,ri_basis=ri,THRDEN=1.0e-9,THRVAR=1.0e-11}
+CCSD_HIGH=ENERGC-ENERGR
+T_HIGH=ENERGY-ENERGC
+
+e_AB_AB_q=energy
+
+X_LOW=3
+X_HIGH=4
+
+ALPHA=1.63
+BETA=4.255221
+GAMMA=3.195354
+
+! We run the extrapolation procedure
+
+EXTRAP
+
+! We obtain the Complete Basis Set energy
+
+e_MB=E_HF_CBS+E_CCSD_CBS+E_T_CBS

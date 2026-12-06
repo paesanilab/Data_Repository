@@ -1,0 +1,210 @@
+memory,256,M
+
+gthresh,zero=1.0e-16,twoint=3.0e-15,energy=1.0e-12,gradient=1.0e-8
+gprint,orbitals
+
+
+! Extrapolation from peterson's paper
+! J. Chem. Phys. 131, 194105 (2009); http://dx.doi.org/10.1063/1.3265857
+PROC EXTRAP
+  A=EXP(-ALPHA*(X_LOW-X_HIGH))
+  E_HF_CBS=(HF_LOW - A*HF_HIGH)/(1-A)
+  B=(X_LOW/X_HIGH)^(-BETA)
+  E_CCSD_CBS=(CCSD_LOW - B*CCSD_HIGH)/(1-B)
+  C=(X_LOW/X_HIGH)^(-GAMMA)
+  E_T_CBS=(T_LOW - C*T_HIGH)/(1-C)
+ENDPROC
+
+SYMMETRY,NOSYM
+geomtyp=xyz
+geometry={
+O       0.000000000e+00   0.000000000e+00   0.000000000e+00
+H       5.162187927e-01   7.372368399e-01   0.000000000e+00
+H       5.735764364e-01  -8.191520443e-01   0.000000000e+00
+Na     -2.047052260e+00   1.181866174e+00   8.141064985e-01
+}
+
+basis={
+default=avtz,Na=cc-pwCvtz
+set,df
+default=avtz/mp2fit,Na=cc-pwCVtZ/mp2fit
+set,jk
+default=avtz/jkfit,Na=def2-qzvpp/jkfit
+set,ri
+default=avtz/optri,Na=cc-pwCVtZ/mp2fit
+}
+
+CHARGE=1,SPIN=0
+hf
+HF_LOW=ENERGY
+{mp2;core,2}
+{ccsd(t)-f12b,df_basis=df,df_basis_exch=jk,ri_basis=ri,THRDEN=1.0e-9,THRVAR=1.0e-11;core,2}
+CCSD_LOW=ENERGC-ENERGR
+T_LOW=ENERGY-ENERGC
+
+e_AB_AB_t=energy
+
+SYMMETRY,NOSYM
+basis={
+default=avqz,Na=cc-pwCvqz
+set,df
+default=avqz/mp2fit,Na=cc-pwCVqZ/mp2fit
+set,jk
+default=avqz/jkfit,Na=def2-qzvpp/jkfit
+set,ri
+default=avqz/optri,Na=cc-pwCVqZ/mp2fit
+}
+
+CHARGE=1,SPIN=0
+hf
+HF_HIGH=ENERGY
+{mp2;core,2}
+{ccsd(t)-f12b,df_basis=df,df_basis_exch=jk,ri_basis=ri,THRDEN=1.0e-9,THRVAR=1.0e-11;core,2}
+CCSD_HIGH=ENERGC-ENERGR
+T_HIGH=ENERGY-ENERGC
+
+e_AB_AB_q=energy
+
+X_LOW=3
+X_HIGH=4
+
+ALPHA=1.63
+BETA=4.255221
+GAMMA=3.195354
+
+! We run the extrapolation procedure
+
+EXTRAP
+
+! We obtain the Complete Basis Set energy
+
+e_AB_AB_tq=E_HF_CBS+E_CCSD_CBS+E_T_CBS
+
+geometry={
+O       0.000000000e+00   0.000000000e+00   0.000000000e+00
+H       5.162187927e-01   7.372368399e-01   0.000000000e+00
+H       5.735764364e-01  -8.191520443e-01   0.000000000e+00
+}
+
+basis={
+default=avtz,Na=cc-pwCvtz
+set,df
+default=avtz/mp2fit,Na=cc-pwCVtZ/mp2fit
+set,jk
+default=avtz/jkfit,Na=def2-qzvpp/jkfit
+set,ri
+default=avtz/optri,Na=cc-pwCVtZ/mp2fit
+}
+
+CHARGE=0,SPIN=0
+hf
+HF_LOW=ENERGY
+{mp2;core,1}
+{ccsd(t)-f12b,df_basis=df,df_basis_exch=jk,ri_basis=ri,THRDEN=1.0e-9,THRVAR=1.0e-11;core,1}
+CCSD_LOW=ENERGC-ENERGR
+T_LOW=ENERGY-ENERGC
+
+e_A_A_t=energy
+
+SYMMETRY,NOSYM
+basis={
+default=avqz,Na=cc-pwCvqz
+set,df
+default=avqz/mp2fit,Na=cc-pwCVqZ/mp2fit
+set,jk
+default=avqz/jkfit,Na=def2-qzvpp/jkfit
+set,ri
+default=avqz/optri,Na=cc-pwCVqZ/mp2fit
+}
+
+CHARGE=0,SPIN=0
+hf
+HF_HIGH=ENERGY
+{mp2;core,1}
+{ccsd(t)-f12b,df_basis=df,df_basis_exch=jk,ri_basis=ri,THRDEN=1.0e-9,THRVAR=1.0e-11;core,1}
+CCSD_HIGH=ENERGC-ENERGR
+T_HIGH=ENERGY-ENERGC
+
+e_A_A_q=energy
+
+X_LOW=3
+X_HIGH=4
+
+ALPHA=1.63
+BETA=4.255221
+GAMMA=3.195354
+
+! We run the extrapolation procedure
+
+EXTRAP
+
+! We obtain the Complete Basis Set energy
+
+e_A_A_tq=E_HF_CBS+E_CCSD_CBS+E_T_CBS
+
+
+geometry={
+Na     -2.047052260e+00   1.181866174e+00   8.141064985e-01
+}
+
+
+basis={
+default=avtz,Na=cc-pwCvtz
+set,df
+default=avtz/mp2fit,Na=cc-pwCVtZ/mp2fit
+set,jk
+default=avtz/jkfit,Na=def2-qzvpp/jkfit
+set,ri
+default=avtz/optri,Na=cc-pwCVtZ/mp2fit
+}
+
+CHARGE=1,SPIN=0
+hf
+HF_LOW=ENERGY
+{mp2;core,1}
+{ccsd(t)-f12b,df_basis=df,df_basis_exch=jk,ri_basis=ri,THRDEN=1.0e-9,THRVAR=1.0e-11;core,1}
+CCSD_LOW=ENERGC-ENERGR
+T_LOW=ENERGY-ENERGC
+
+e_B_B_t=energy
+
+SYMMETRY,NOSYM
+basis={
+default=avqz,Na=cc-pwCvqz
+set,df
+default=avqz/mp2fit,Na=cc-pwCVqZ/mp2fit
+set,jk
+default=avqz/jkfit,Na=def2-qzvpp/jkfit
+set,ri
+default=avqz/optri,Na=cc-pwCVqZ/mp2fit
+}
+
+CHARGE=1,SPIN=0
+hf
+HF_HIGH=ENERGY
+{mp2;core,1}
+{ccsd(t)-f12b,df_basis=df,df_basis_exch=jk,ri_basis=ri,THRDEN=1.0e-9,THRVAR=1.0e-11;core,1}
+CCSD_HIGH=ENERGC-ENERGR
+T_HIGH=ENERGY-ENERGC
+
+e_B_B_q=energy
+
+X_LOW=3
+X_HIGH=4
+
+ALPHA=1.63
+BETA=4.255221
+GAMMA=3.195354
+
+! We run the extrapolation procedure
+
+EXTRAP
+
+! We obtain the Complete Basis Set energy
+
+e_B_B_tq=E_HF_CBS+E_CCSD_CBS+E_T_CBS
+
+
+IE_t=(e_AB_AB_t-e_A_A_t-e_B_B_t)*tokcal
+IE_q=(e_AB_AB_q-e_A_A_q-e_B_B_q)*tokcal
+IE_tq=(e_AB_AB_tq-e_A_A_tq-e_B_B_tq)*tokcal
