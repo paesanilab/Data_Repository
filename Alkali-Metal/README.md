@@ -26,10 +26,10 @@ The input computes `IE_TQ` by subtracting the two extrapolated fragment energies
 
 | System | Molpro input | Archived output | Geometry | Training frame | `IE_TQ` (kcal/mol) |
 | --- | --- | --- | --- | ---: | ---: |
-| Li⁺–H₂O | [Input](Lithium/2-body/molpro_example/input.inp) | [Log](Lithium/2-body/molpro_example/input.log) | [XYZ](Lithium/2-body/molpro_example/geometry.xyz) | [11,255](Lithium/2-body/li_2b_training_set.xyz#L67525) | −12.07714033 |
-| Na⁺–H₂O | [Input](Sodium/2-body/molpro_example/input.inp) | [Log](Sodium/2-body/molpro_example/input.log) | [XYZ](Sodium/2-body/molpro_example/geometry.xyz) | [11,254](Sodium/2-body/na_2b_training_set.xyz#L67519) | −18.51673521 |
-| K⁺–H₂O | [Input](Potassium/2-body/molpro_example/input.inp) | [Log](Potassium/2-body/molpro_example/input.log) | [XYZ](Potassium/2-body/molpro_example/geometry.xyz) | [11,217](Potassium/2-body/k_2b_training_set.xyz#L67297) | −12.81951839 |
-| Rb⁺–H₂O | [Input](Rubidium/2-body/molpro_example/input.inp) | [Log](Rubidium/2-body/molpro_example/input.log) | [XYZ](Rubidium/2-body/molpro_example/geometry.xyz) | [11,105](Rubidium/2-body/rb_2b_training_set.xyz#L66625) | −5.80530540 |
-| Cs⁺–H₂O | [Input](Cesium/2-body/molpro_example/input.inp) | [Log](Cesium/2-body/molpro_example/input.log) | [XYZ](Cesium/2-body/molpro_example/geometry.xyz) | [11,099](Cesium/2-body/cs_2b_training_set.xyz#L66589) | −1.78540813 |
+| Li⁺–H₂O | [Input](Lithium/2-body/molpro_example/input.inp) | [Log](Lithium/2-body/molpro_example/input.log) | [XYZ](Lithium/2-body/molpro_example/geometry.xyz) | 11,255 ([training XYZ](Lithium/2-body/li_2b_training_set.xyz)) | −12.07714033 |
+| Na⁺–H₂O | [Input](Sodium/2-body/molpro_example/input.inp) | [Log](Sodium/2-body/molpro_example/input.log) | [XYZ](Sodium/2-body/molpro_example/geometry.xyz) | 11,254 ([training XYZ](Sodium/2-body/na_2b_training_set.xyz)) | −18.51673521 |
+| K⁺–H₂O | [Input](Potassium/2-body/molpro_example/input.inp) | [Log](Potassium/2-body/molpro_example/input.log) | [XYZ](Potassium/2-body/molpro_example/geometry.xyz) | 11,217 ([training XYZ](Potassium/2-body/k_2b_training_set.xyz)) | −12.81951839 |
+| Rb⁺–H₂O | [Input](Rubidium/2-body/molpro_example/input.inp) | [Log](Rubidium/2-body/molpro_example/input.log) | [XYZ](Rubidium/2-body/molpro_example/geometry.xyz) | 11,105 ([training XYZ](Rubidium/2-body/rb_2b_training_set.xyz)) | −5.80530540 |
+| Cs⁺–H₂O | [Input](Cesium/2-body/molpro_example/input.inp) | [Log](Cesium/2-body/molpro_example/input.log) | [XYZ](Cesium/2-body/molpro_example/geometry.xyz) | 11,099 ([training XYZ](Cesium/2-body/cs_2b_training_set.xyz)) | −1.78540813 |
 
 To rerun an example, copy `input.inp` into a writable run directory and run `molpro -o rerun.log input.inp`. Compare `IE_TQ` in the output with the value above. The Li⁺ and Cs⁺ input files request `512 M` words of memory, while their archived logs record `256 M`. Machine-specific metadata has been redacted from the logs.
