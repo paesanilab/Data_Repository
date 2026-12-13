@@ -31,3 +31,4 @@ The project READMEs describe the datasets, model files, and simulation inputs an
 | [SU-102_ionic_conductivity](SU-102_ionic_conductivity/README.md) | [Lithium-ion transport in SU-102, J. Am. Chem. Soc. (2026)](https://doi.org/10.1021/jacs.6c17976) |
 | [TIP4P-Ice-Phase-Diagram](TIP4P-Ice-Phase-Diagram/README.md) | [TIP4P/Ice phase diagram, J. Chem. Phys. 157, 054504 (2022)](https://doi.org/10.1063/5.0097463) |
 | [water_entropy](water_entropy/README.md) | [Entropy of liquid water, J. Phys. Chem. B 128, 6885–6891 (2024)](https://doi.org/10.1021/acs.jpcb.4c03245) |
+| [electrofreezing](electrofreezing/README.md) | [From electrofreezing to quantum destabilization of MB-pol water under electric fields] |
