@@ -2,5 +2,4 @@ From electrofreezing to quantum destabilization of MB-pol water under electric f
 
 Richa Rashmi, Gaetano Denaro, Ethan F. Bull-Vulpe, Henry Agnew, Francesco Paesani, and Giuseppe Cassone
 
-Input files for Classical MD simulations using LAMMPS interfaced with MBX, and PIMD and RPMD simulations using i-PI interfaced with MBX, all performed with MB-pol
-under a static electric field of 0.3 V/angstrom along the z direction.
+Input files for Classical MD simulations using LAMMPS interfaced with MBX, and PIMD and RPMD simulations using i-PI interfaced with MBX, all performed with MB-pol under a static electric field of 0.3 V/angstrom along the z direction.
