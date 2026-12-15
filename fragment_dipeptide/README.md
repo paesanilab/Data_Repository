@@ -64,8 +64,7 @@ phi=<phi, degrees> psi=<psi, degrees> E_rel_kcal=<relative energy> E_abs_kcal=<a
   compared. For the `ccsdt` files of PHE, LEU, LYS, ARG and GLU only relative energies exist, and the value is `NA`.
 * The grid has 36 x 36 = 1296 points. Where a frame at the off-grid global minimum is present it is the first frame
   (1297 frames). Some scans are incomplete (see `ramachandran/index.csv` for the number of frames of every dipeptide):
-  PRO covers phi = -100 to -40 only (253 frames); ARG has 1284 frames, GLU 1293 and VAL 1238 frames with a CCSD(T) energy
-  (the `mbnrg`, `ff14sb` and `ff19sb` files of VAL contain all 1296 frames).
+  PRO covers phi = -100 to -40 only (253 frames); ARG has 1284 frames, GLU 1293 and VAL 1238 frames.
 
 `ramachandran/index.csv` columns: `dipeptide`; `n_frames_models` (frames in the `mbnrg`, `ff14sb`, `ff19sb` files);
 `n_frames_ccsdt`; `ccsdt_absolute` (whether `E_abs_kcal` of the reference is given).
