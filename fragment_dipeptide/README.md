@@ -34,7 +34,7 @@ Each file is a multi-frame xyz file (extended mbfit format):
 
 Test sets contain 200 structures, except `CONH` (199), `CH3CONHCH` (181), `CONHCHCH3` (92) and `CH3CH2`, `CHCH2CH3`,
 `CHCHCH2` (500 each).
-Training sets contain between 11 358 and 57 121 structures.
+Training sets contain between 11358 and 57121 structures.
 
 ## ramachandran
 
