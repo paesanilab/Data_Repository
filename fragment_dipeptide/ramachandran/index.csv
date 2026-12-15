@@ -1,13 +1,13 @@
 dipeptide,n_frames_models,n_frames_ccsdt,ccsdt_absolute,geometry_source
 ALA,1296,1296,yes,alanine/uma/out_re.xyz
-VAL,1296,1238,yes,valine/uma/opted_val2_pes.xyz
+VAL,1238,1238,yes,valine/uma/opted_val2_pes.xyz
 LEU,1297,1297,no (relative only),leucine/uma/training_set_leu_opt.xyz
 ILE,1297,1297,yes,isoleucine/UMA/training_set_isoleucine-re.xyz
 LYS,1296,1296,no (relative only),lysine/uma/training_set_lysine-re.xyz
 SER,1296,1296,yes,serine/uma/training_set_serine-re.xyz
 TRP,1297,1297,yes,trp/uma/training_set_trp-re.xyz
 TYR,1297,1297,yes,tyr/uma/training_set_tyr.xyz
-MET,1303,1303,yes,met/uma/training_set_met-re.xyz
+MET,1296,1296,yes,met/uma/training_set_met-re.xyz
 GLY,1297,1297,yes,gly/uma/training_set_gly-re.xyz
 PHE,1297,1297,no (relative only),phe/ccsdt-geom/uma/training_set_phe-re.xyz
 THR,1296,1296,yes,the_rest_seven/THR/uma/training_set_thr-re.xyz

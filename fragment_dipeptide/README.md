@@ -32,8 +32,9 @@ Each file is a multi-frame xyz file (extended mbfit format):
   structure in the fit. For the one-body fragments the two numbers are identical.
 * The optional extra columns after the coordinates are the mbfit atom label and the connectivity of the atom.
 
-Test sets contain 200 structures (100 for `CONHCHCH3`; 500 for `CH3CH2`, `CHCH2CH3` and `CHCHCH2`).
-Training sets contain between 11 358 and 57 321 structures.
+Test sets contain 200 structures, except `CONH` (199), `CH3CONHCH` (181), `CONHCHCH3` (92) and `CH3CH2`, `CHCH2CH3`,
+`CHCHCH2` (500 each).
+Training sets contain between 11 358 and 57 121 structures.
 
 ## ramachandran
 
